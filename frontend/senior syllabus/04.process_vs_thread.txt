@@ -6,12 +6,27 @@ Process vs. thread separation is the foundational operating system distinction t
 
 * Thread (Unit of CPU Execution): The smallest sequence of programmed instructions managed independently by the OS scheduler. Threads live *inside* a parent process and share the exact same virtual memory space (heap, global variables, open sockets), while maintaining only their own lightweight Call Stack and CPU registers (program counter).
 
-| Dimension | Process | Thread |
+A. Memory Space
+   Process — Completely isolated virtual address space
+   Thread  — Shared heap and address space with sibling threads
 
-A. Memory Space| Completely isolated virtual address space | Shared heap and address space with sibling threads |
-B. Creation & Context Switch Cost | Heavy (requires new page tables, kernel structures, and TLB flushes) | Lightweight (shares existing memory mappings; only swaps stack pointer & registers) |
-C. Communication Mechanism | Slow, explicit IPC (serialization/deserialization over pipes or sockets) | Fast, direct shared memory reads/writes (requires locks/atomics to prevent race conditions) |
-D. Failure Domain | Contained: If a process crashes, the OS reclaims its memory and sibling processes survive | Fatal to Host: An unhandled exception or segfault in one thread terminates the entire parent process |
+B. Creation & Context Switch Cost
+   Process — Heavy (requires new page tables, kernel structures, and TLB
+             flushes)
+   Thread  — Lightweight (shares existing memory mappings; only swaps stack
+             pointer & registers)
+
+C. Communication Mechanism
+   Process — Slow, explicit IPC (serialization/deserialization over pipes or
+             sockets)
+   Thread  — Fast, direct shared memory reads/writes (requires locks/atomics to
+             prevent race conditions)
+
+D. Failure Domain
+   Process — Contained: If a process crashes, the OS reclaims its memory and
+             sibling processes survive
+   Thread  — Fatal to Host: An unhandled exception or segfault in one thread
+             terminates the entire parent process
 
 
 
