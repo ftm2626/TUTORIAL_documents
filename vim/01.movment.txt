@@ -1,0 +1,12 @@
+h : left
+j : down
+k : up
+l : right
+
+
+
+
+w : move to the start of next word
+e : move to the end of a word
+b : move back in a word
+

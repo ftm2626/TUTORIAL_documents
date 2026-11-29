@@ -1,0 +1,3 @@
+i : enter insert mode before cursor
+a : enter insert mode after cursor
+esc : go back to normal mode
