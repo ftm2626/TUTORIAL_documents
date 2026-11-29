@@ -1,0 +1,27 @@
+IPC (Inter-Process Communication) is the set of mechanisms an operating system provides to allow separate, isolated processes to exchange data and coordinate actions.
+
+Because the operating system locks every process inside its own private virtual memory space for security and crash protection, one process cannot directly read a variable or call a function inside another process. IPC is the controlled bridge across that wall.
+
+How IPC Works Under the Hood
+
+Since processes do not share standard memory pointers, passing information requires a three-step pipeline:
+
+1. Serialization (Marshaling): The sending process converts structured data (like a JavaScript object or a network request) into a flat stream of raw bytes.
+2. Transport: The operating system moves those bytes through a secure communication channel—typically Named Pipes (on Windows), UNIX Domain Sockets (on macOS/Linux), or Shared Memory buffers for massive payloads.
+3. Deserialization (Unmarshaling): The receiving process reads the byte stream and reconstructs it back into usable data structures.
+
+Why It Matters in Frontend & Browsers
+
+In a browser's multi-process architecture, IPC is how the sandboxed webpage talks to the outside world:
+
+* API Requests (`fetch`): A tab's Renderer process is locked in a security sandbox and cannot open network sockets. When your code calls `fetch()`, the Renderer sends an IPC message (using a system like Chromium's Mojo) to the Network Process, which makes the actual request and sends the response back over IPC.
+
+
+* Cross-Origin `postMessage`: When two iframes from different domains communicate via `window.postMessage()`, Site Isolation keeps them in separate processes. The browser serializes your payload, routes it through IPC to the main Browser process for security checks, and delivers it to the other frame's process.
+
+
+* Rendering Pixels: When the Renderer finishes calculating layout and paint instructions, it sends them over IPC to the GPU Process so they can be drawn onto your screen.
+
+The Senior Engineering Catch: Serialization Cost
+
+IPC is asynchronous and not free. Converting large JavaScript objects into bytes and back takes CPU time. In performance-critical apps, repeatedly sending huge payloads across process boundaries (such as massive JSON blobs via `postMessage` to a cross-origin iframe) causes measurable latency and main-thread stalls.

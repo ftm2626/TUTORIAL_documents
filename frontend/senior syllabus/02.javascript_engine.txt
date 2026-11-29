@@ -1,0 +1,20 @@
+handles the logic and calculations:
+
+1.Parses: Reads raw JavaScript text and turns it into an Abstract Syntax Tree (AST).   
+
+2.Bytecode Generation: Converts that AST into portable bytecode.
+
+3.Execution & JIT Compilation: Runs the bytecode using an interpreter, and identifies "hot" (frequently run) functions to compile them directly into machine code via Just-In-Time (JIT) compilers (like Warp and IonMonkey) for high performance.   
+
+4.Memory & Garbage Collection: Allocates objects on the heap and runs a garbage collector to reclaim unused memory.   
+
+
+JS Engine                   Maintained By       Paired Layout Engine        Used In
+
+SpiderMonkey                Mozilla             Gecko                       Firefox, GNOME desktop shell, CouchDB   
+V8                          Google              Blink                       Chrome, Edge, Brave, Node.js, Deno   
+JavaScriptCore (Nitro)      Apple               WebKit                      Safari, Bun
+
+
+
+

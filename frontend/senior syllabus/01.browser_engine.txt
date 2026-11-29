@@ -1,0 +1,18 @@
+What Does It Actually Do?
+A browser engine is the core engine under the hood of a web browser. When you visit a website, Gecko takes the raw code and turns it into the interactive visual page you see on your screen:
+
+1.Reads and parses HTML to build the page structure (DOM).
+
+2.Reads and applies CSS to calculate layout, styling, and positioning.
+
+3.Coordinates with SpiderMonkey (Mozillaâ€™s JavaScript engine) to execute scripts.
+
+4.Handles text rendering, image decoding, and passes visual instructions to the GPU to paint pixels on the screen.
+
+
+
+Engine      Developed By            Primary Browsers
+
+Gecko,      Mozilla,                "Firefox, Firefox for Android, Tor Browser, Thunderbird (email)"
+Blink,      Google (Chromium),      "Chrome, Edge, Brave, Opera, Vivaldi"
+WebKit,     Apple,                  Safari (macOS and iOS)
