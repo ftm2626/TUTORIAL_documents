@@ -1,0 +1,31 @@
+string.trimStart() / string.trimEnd() : works like trim() but removes whitespace only from the start/end of a string
+   hello world   .trimStart() :hello world   end
+   hello world   .trimEnd() :   hello worldend
+   hello world   .trim() :hello worldend
+
+Object.fromEntries() : creates an object from iterable key/value pairs
+Object.fromEntries([ ["apples", 300], ["pears", 900], ["bananas", 500], ]) : {apples : 300, bananas : 500 ,pears : 900,apples : 300 bananas : 500 pears : 900}
+
+Optional catch Binding : From ES2019 you can omit the catch parameter if you don't need it
+try {
+  // code
+} catch (err) {
+  // code
+}
+try {
+  // code
+} catch {
+  // code
+}
+
+array.flat() : creates a new array by flattening a nested array
+[[1,2],[3,4],[5,6]].flat() : [1, 2, 3, 4, 5, 6]
+
+array.flatMap() : first maps all elements of an array and then creates a new array by flattening the array.
+[1, 2, 3, 4, 5, 6].flatMap((x) => x * 2) : [2, 4, 6, 8, 10, 12]
+
+revised functions
+Stable Array sort()
+Revised JSON.stringify()
+Separator Symbols : Line separators and paragraph separator symbols (\u2028 and \u2029) are now allowed in string literals.
+Revised Function toString()

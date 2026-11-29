@@ -1,0 +1,86 @@
+let and const : let keyword allows you to declear a variable with block scope. const is the same but can not be changed.
+
+arrow functions : for writing functions. they do not need the 'function' keyword or the return 'keyword'
+arrow functions do NOT have "this" keyword, they are not suited fo defining object methods. they are not hoised and must be defined before using.
+
+the spred oprator (...) : the ... oprator expands an iterable (like an array) into more elements.
+
+the for/of loop : loops through the values of an iterable objects such as : Arrays, Strings, Maps, NodeLists and more.
+for(let x of 'string1') { string2 = x + string2 } : 1gnirts
+
+Promises : a promise in a javascript object that links 'producing code' and 'consuming code', 'producing code' can take some time and 'consuming code' must wait for the result.
+const myPromise = new promise(function(myResolve,myReject){ myResolve()--> when successfull; myReject() --> when error })
+myPromise.then(function (value) {code if successfull}, function(error) { code if some error} )
+
+the symbol type : a js symbol is a primitive datatype like number. it represents a uniqe 'hidden' identifier that no other code can accidentally access.
+const person = { name:'john',age :50 }
+let id = Symbol(id)
+person[id] = 123456
+person[id] = 123456
+person.id :  //undefined
+Symbols are always unique. if you create 2 the values will be diffrent
+
+default prameter values : funciton myfunc(x,y = 10) return x + y ; myfunc(5) --> returns 50
+
+funciton reset parameter : (...props) allows function to treat an indefinit number of arguments as an ARRAY
+
+String.includes() : returns boolean if an string includes something.
+this is my string1 sentence..inclues(string1) :
+
+String.startsWith() / String.endsWith() : returns a boolean if a string starts/ends with a spicific value.
+this is my string1 sentence..startsWith("this") :  true
+this is my string1 sentence..endsWith("string1") :  false
+
+Array.from() : returns an array from any object with a length property or any iterable object.
+Array.from("abcdefg") : [a,b,c,d,e,f,g]
+
+array.keys() : returns an array iterator object with the keys of an array
+["Banana", "Orange", "Apple", "Mango"].keys() :
+
+array.find() : returns the value of the first array element that passes a test function
+["Banana", "Orange", "Apple", "Mango"].find((value,index,array) => return value === "Mango") : Mango
+
+array.findIndex() : return the index of the first array element that passes a test funciton
+["Banana", "Orange", "Apple", "Mango"].findIndex((value,index,array) => return value === "Mango") : 3
+
+Math.trunc(x) : returns the integer part of x
+Math.trunc(1.4) : 1
+Math.trunc(1.7) : 1
+Math.trunc(-1.5) : -1
+
+Math.sign(x) : returns if x is negative, null or positive
+Math.sign(-2) : -1
+Math.sign(5) : 1
+Math.sign(0) : 0
+Math.sign(3.5) : 1
+
+Math.cbrt(x) : returns the cube root of x
+Math.cbrt(8) : 2
+Math.cbrt(25) : 2.924017738212866
+Math.cbrt(30) : 3.1072325059538586
+
+Math.log2(x) : returns the base 2 legarithm of x
+Math.log2(2) : 1
+Math.log2(40) : 3.321928094887362
+Math.log2(15) : 3.9068905956085187
+
+Math.log10(x) : returns the base 10 legarithm of x
+Math.log10(10) : 1
+Math.log10(40) : 1
+Math.log10(15) : 1.1760912590556813
+
+Number.isInteger(x) : returns true f x is integer
+
+Number.isSafeInteger(x) : returns true f x is safe integer. A safe integer is an integer that can be exactly represented as a double precision number.
+
+isFinite() : returns false if the argument is Infinity or NaN.
+isFinite(10/0); // returns false
+isFinite(10/1); // returns true
+
+isNaN() : returns true if the argument is NaN
+
+object.entries() : returns an Array Iterator object with key/value pairs:
+
+Modules
+import { name, age } from "./person.js"
+import message from "./message.js";

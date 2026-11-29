@@ -1,0 +1,23 @@
+BigIn : BigInt variables are used to store big integer values that are too big to be represented by a a normal JavaScript Number
+To create a BigInt, append n to the end of an integer or call BigInt()
+let y = 9999999999999999; // too big
+let y = 9999999999999999n;
+let y = BigInt(1234567890123456789012345)
+
+string.matchAll() : search for all occurences of a string in a string
+eg in code
+
+?? : The ?? operator returns the first argument if it is not nullish (null or undefined). Otherwise it returns the second.
+let name = null; let text = "missing"; let result = name ?? text;
+
+The Optional Chaining Operator (.?) : returns undefined if an object is undefined or null (instead of throwing an error).
+const car = {type:"Fiat", model:"500", color:"white"}; let name = car?.name;
+
+Logical AND Assignment Operator (&&=) :is used between two values. If the first value is true, the second value is assigned.
+let x = 10; x &&= 5;
+
+Logical OR Assignment Operator (||=) :is used between two values. If the first value is false, the second value is assigned.
+let x = 10; x ||= 5;
+
+Nullish Coalescing Assignment Operator (??=) : is used between two values. If the first value is undefined or null, the second value is assigned.
+let x = 10; x ??= 5;

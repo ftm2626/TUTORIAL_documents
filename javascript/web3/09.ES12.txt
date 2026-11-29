@@ -1,0 +1,14 @@
+string.replaceAll() :The replaceAll() method allows you to specify a regular expression instead of a string to be replaced. If the parameter is a regular expression, the global flag (g) must be set, otherwise a TypeError is thrown
+text = text.replaceAll("Cats","Dogs");
+text = text.replaceAll(/Cats/g,"Dogs");
+
+the numeric separator (_) : makes numbers more readable
+const num = 1_000_000_000; // 1000000000
+
+array.at()/ string.at() : returns an indexed element from an array/string. returns the same as []
+const fruits = ["Banana", "Orange", "Apple", "Mango"];
+let fruit = fruits.at(2);
+let fruit = fruits[2];
+const name = "W3Schools";
+let letter = name.at(2);
+let letter = name[2];

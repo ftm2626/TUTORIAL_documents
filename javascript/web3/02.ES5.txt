@@ -1,0 +1,78 @@
+example string : this is my string in this file
+use strict : defines that javascript code should execute in strict mode, ex. not using undeclare variables
+
+chatAt() : returns the character at a spicific index in a string
+chartAt(2) : i
+
+string[3] : s
+
+string over multiple lines :
+Hello \ world
+this is not recomanded
+"hello" + "world"
+
+obj = name:"john", age:24
+obj.name : john
+
+trim(): this method removes white spaces from both sides of string
+original :      hello world      ,length = 22
+trim : hello world , length = 11
+
+Array.isArray() : checks if an object is array
+Array.isArray(string) :
+Array.isArray(array) :
+
+array.forEach() : calls a function once for each array element, it does NOT return a new array.
+const text = ""
+[23,45,65,43,78].forEach(value => text = text + value) :2345654378
+
+array.map() : calls a function once for each array element, it DOES return a new array.
+[23,45,65,43,78].map((value,index,array) => value + 2) : 2547674580
+
+array.filter : filters out values based on condition. return multiple.
+[23,45,65,43,78].filter((value,index,array) => value > 60) : 6578
+
+array.reduce() :
+[23,45,65,43,78].reduce((total,value,index,array) => total + value)
+254
+
+array.reduceRight() : array.reduce() iterates over the array elements left to right but array.reduceRight() iterates ove the lements from right to left
+[23,45,65,43,78].reduceRight((total,value) => total + value)
+254
+
+array.every() : checks if all array values pass a test. return boolean
+[23,45,65,43,78].every((value,index,array)=> value > 60) : allover is
+
+array.some() : checks if some aray values pass a test, returns a boolean
+[23,45,65,43,78].some((value)=> value > 60) : allover is
+
+array.indexOf() : search an array for an element value and return it's position
+["banana", "orange", "apple", "mango"].indexOf("mango") : 3
+
+array.lastIndexOf() : is the same of array.indexOf(),but searches from the end of the array
+["banana", "orange", "apple", "mango"].lastIndexOf("mango") : 3
+
+JSON.parse() : converts the text into javascript object
+JSON.parse({"name" : "john" , "age" : "24" }).name : john
+
+JSON.stringfy() : converts object into string
+JSON.stringfy({ name: "john", age: 24 }) : {"name":"john","age":24}
+
+Data.now() : returns a number of miliseconds since zero date (jan 1.1970)
+Date.now() : Date.now()
+
+date.toISOString() : converts a date object to a string, using the ISO standard format
+(new Date()).toISOString() : new Date().toISOString()
+
+data.toJSON : convers a date object into a string, formatted as JSON date
+(new Date()).toJSON() :new Date().toJSON()
+
+Property Getters and Setters
+es5 lets you define object methods with a syntax that looks like getting or setting a property.
+const objectGS = {firstName: "john", lastName: "doe", age: 0, get fullName() {return this.firstName + " " + this.lastName;}, set setAge(value: number) {this.age = value;},}; objectGS.age = 24
+object.fullName : john doe
+object.age : 24
+
+Function bind() : with the bind method an oject can borrow a method from another object
+eg. in code
+doe jane

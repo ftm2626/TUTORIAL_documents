@@ -1,0 +1,9 @@
+** : raises the first oerand to the prowe of the second operand. the same result as Math.pow(x,y)
+5 ** 2 = 25
+5 ** 10 = 9765625
+
+**= : raises the value of a variable to the power of the right operand
+let x = 5; x **= 2; x=25
+
+Array.includes() : check if an element is present in an array
+["Banana", "Orange", "Apple", "Mango"].includes("Mango") : true
