@@ -1,18 +1,18 @@
-yy : copy the whole line
-3yy : copy 3 lines
+yy      : copy the whole line
+3yy     : copy 3 lines
 
-p : paste below the current line
-P : paste above
+p       : paste below the current line
+P       : paste above
 
-yiw : copy the word under the cursor
-p : paste after the cursor
+yiw     : copy the word under the cursor
+p       : paste after the cursor
 
-daw : delete the whole word and white space
-ciw : delete the word and enter insert mode
-dd : delete the whole line
-3dd : delete the current line and next 2 lines
-D : delete from cursor to end of line
-d0 : delete from cursor to begining of line
-dw : delete the next word
-u : undo delete
-p : paste deleted line
+daw     : delete the whole word and white space
+ciw     : delete the word and enter insert mode
+dd      : delete the whole line
+3dd     : delete the current line and next 2 lines
+D       : delete from cursor to end of line
+d0      : delete from cursor to begining of line
+dw      : delete the next word
+u       : undo delete
+p       : paste deleted line
